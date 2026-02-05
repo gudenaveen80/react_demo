@@ -1,6 +1,6 @@
 import img1 from "../assets/Images/IPL-3.jpeg";
 import demo from "../assets/videos/VID20250611141557.mp4";
-import Student from "../assets/external/student.json";
+import Student from "../assets/external/Student.json";
 import Family from "../assets/external/Student2.json";
 export const MediaFiles = () => {
   console.log(Family);
